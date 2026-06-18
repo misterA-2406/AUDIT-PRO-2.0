@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom OKLCH palette specified in prompt requirements */
+  --color-background-warm: oklch(0.965 0.012 85);       /* Warm Ivory */
+  --color-foreground-deep: oklch(0.28 0.012 70);       /* Deep Graphite */
+  --color-card-cream: oklch(0.985 0.008 85);          /* Soft Cream */
+  --color-primary-accent: oklch(0.42 0.025 60);       /* Deep Clay/Taupe */
+  --color-secondary-accent: oklch(0.92 0.018 80);     /* Warm Sand */
+  --color-destructive-clay: oklch(0.55 0.10 28);      /* Dusty Terracotta */
+}
+
+/* Global resets for premium client experience */
+body {
+  background-color: oklch(0.965 0.012 85);
+  color: oklch(0.28 0.012 70);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling for premium elegance */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(0.42 0.025 60 / 20%);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.42 0.025 60 / 40%);
+}
+
+/* Leaflet stylesheet overrides to fit design tokens */
+.leaflet-container {
+  font-family: inherit;
+  border-radius: 0.75rem;
+  background: oklch(0.985 0.008 85) !important;
+}
+
+.leaflet-bar {
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+}
+
+.leaflet-bar a {
+  background-color: oklch(0.985 0.008 85) !important;
+  color: oklch(0.28 0.012 70) !important;
+  border-bottom: 1px solid oklch(0.92 0.018 80) !important;
+}
+
+.leaflet-bar a:hover {
+  background-color: oklch(0.92 0.018 80) !important;
+}

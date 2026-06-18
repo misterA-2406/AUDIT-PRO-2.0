@@ -1,0 +1,8 @@
+{
+  "name": "Lead to Launch",
+  "description": "A premium freelance agency client acquisition funnel automation tool for local service-based businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
